@@ -19,6 +19,8 @@ path_prepend "$PNPM_HOME"
 
 alias vim='nvim'
 alias claude='claude --dangerously-skip-permissions'
+alias jit='ssh -J jacksonlafrance@access.scs.carleton.ca student@134.117.128.172'
+alias dbms='ssh -J jacksonlafrance@access.scs.carleton.ca student@134.117.135.154'
 
 export EDITOR=vim
 

@@ -4,7 +4,6 @@ local map = vim.keymap.set
 vim.pack.add({
   {
     src = "https://github.com/stevearc/quicker.nvim",
-    version = "v1.5.1",
   },
 })
 
