@@ -55,6 +55,7 @@ dev/
 opencode-shopify/
 shadowenv/
 uv/
+!kitty/*
 nvim/.claude/
 nvim/.ruby-lsp/
 nvim/**/.pi-precognition/
