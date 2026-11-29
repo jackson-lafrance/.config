@@ -3,7 +3,15 @@ local map = vim.keymap.set
 local homebrew_bin = "/opt/homebrew/bin"
 if vim.fn.executable(homebrew_bin .. "/fd") == 1 then
   vim.env.PATH = homebrew_bin .. ":" .. vim.env.PATH
-  vim.g.cppassist_fd_binary_name = homebrew_bin .. "/fd"
+end
+
+local fd_exe = vim.fn.exepath("fd")
+if fd_exe == "" then
+  fd_exe = vim.fn.exepath("fdfind")
+end
+
+if fd_exe ~= "" then
+  vim.g.cppassist_fd_binary_name = fd_exe
 end
 
 vim.pack.add({
